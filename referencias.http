@@ -1,0 +1,8 @@
+###
+
+post http://localhost:3000/piadas
+Content-type: application/json
+
+{
+  "prompt": "Me conte uma piada sobre programadores"
+}
